@@ -5,12 +5,28 @@
     <description>Geoptimaliseerde feed voor Autobedrijf Gert van Keulen (Facebook/Instagram Ads)</description>
     <link>https://www.gertvankeulen.nl</link>
     <item>
+      <g:id>3232524</g:id>
+      <g:title>Abarth 600E Scorpionissima 54 Kwh 280PK</g:title>
+      <g:description>75 km, 2026</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/abarth/600e/abarth-600e-scorpionissima-54-kwh-280pkhypnotic-purpleperformance-stoelen20nieuw/3232524/?store=7437</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/abarth/600e/abarth-600e-scorpionissima-54-kwh-280pkhypnotic-purpleperformance-stoelen20nieuw/3232524/?store=7437</g:link>
+      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:ABARTH%20600E,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:Scorpionissima%2054%20Kwh%20280PK,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:75%20km%252C%202026,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2036.850%252C-,x_60,y_45/q_80/v1796236997/gertvankeulen_meta_feed/3232524.jpg</g:image_link>
+      <g:brand>Abarth</g:brand>
+      <g:model>600E</g:model>
+      <g:condition>used</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:price>36850.00 EUR</g:price>
+      <g:color>Paars</g:color>
+      <g:year>2026</g:year>
+      <g:mileage>75 km</g:mileage>
+    </item>
+    <item>
       <g:id>3234391</g:id>
       <g:title>Audi Q4 E-Tron 40 Advanced Edition 77 Kwh LEER</g:title>
       <g:description>96.813 km, 2021</g:description>
       <link>https://www.gertvankeulen.nl/voorraad-occasions/audi/q4-e-tron/audi-q4-e-tron-40-advanced-edition-77-kwh-leerwarmtepompstoel-verw-trekhaaksonosnl-autosoh-92/3234391/?store=7437</link>
       <g:link>https://www.gertvankeulen.nl/voorraad-occasions/audi/q4-e-tron/audi-q4-e-tron-40-advanced-edition-77-kwh-leerwarmtepompstoel-verw-trekhaaksonosnl-autosoh-92/3234391/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:AUDI%20Q4%20E-TRON,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:40%20Advanced%20Edition%2077%20Kwh%20LEER,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:96.813%20km%252C%202021,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2030.850%252C-,x_60,y_45/q_80/v1795757442/gertvankeulen_meta_feed/3234391.jpg</g:image_link>
+      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:AUDI%20Q4%20E-TRON,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:40%20Advanced%20Edition%2077%20Kwh%20LEER,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:96.813%20km%252C%202021,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2030.850%252C-,x_60,y_45/q_80/v1796236997/gertvankeulen_meta_feed/3234391.jpg</g:image_link>
       <g:brand>Audi</g:brand>
       <g:model>Q4 E-Tron</g:model>
       <g:condition>used</g:condition>
@@ -39,34 +55,18 @@
     <item>
       <g:id>3234486</g:id>
       <g:title>Bmw X3 Xdrive30e M-Sport PLUS 1E EIG</g:title>
-      <g:description>66371 km, 2024</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/bmw/x3/bmw-x3-xdrive30e-m-sport-plus-1e-eig-nl-autofull-options/3234486/?store={store_code}</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/bmw/x3/bmw-x3-xdrive30e-m-sport-plus-1e-eig-nl-autofull-options/3234486/?store={store_code}</g:link>
-      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179603814628101.JPG</g:image_link>
+      <g:description>66.371 km, 2024</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/bmw/x3/bmw-x3-xdrive30e-m-sport-plus-1e-eig-nl-autofull-options/3234486/?store=7437</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/bmw/x3/bmw-x3-xdrive30e-m-sport-plus-1e-eig-nl-autofull-options/3234486/?store=7437</g:link>
+      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:BMW%20X3,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:Xdrive30e%20M-Sport%20PLUS%201E%20EIG,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:66.371%20km%252C%202024,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2049.850%252C-,x_60,y_45/q_80/v1795407258/gertvankeulen_meta_feed/3234486.jpg</g:image_link>
       <g:brand>Bmw</g:brand>
       <g:model>X3</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>49850 EUR</g:price>
+      <g:price>49850.00 EUR</g:price>
       <g:color>Grijs</g:color>
       <g:year>2024</g:year>
       <g:mileage>66371 km</g:mileage>
-    </item>
-    <item>
-      <g:id>3232524</g:id>
-      <g:title>Fiat 600E Abarth Scorpionissima 54 Kwh 280PK</g:title>
-      <g:description>75 km, 2026</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/fiat/600e/fiat-600e-abarth-scorpionissima-54-kwh-280pkperformance-stoelen20nieuw/3232524/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/fiat/600e/fiat-600e-abarth-scorpionissima-54-kwh-280pkperformance-stoelen20nieuw/3232524/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:FIAT%20600E,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:Abarth%20Scorpionissima%2054%20Kwh%20280PK,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:75%20km%252C%202026,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2036.850%252C-,x_60,y_45/q_80/v1795407258/gertvankeulen_meta_feed/3232524.jpg</g:image_link>
-      <g:brand>Fiat</g:brand>
-      <g:model>600E</g:model>
-      <g:condition>used</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:price>36850.00 EUR</g:price>
-      <g:color>Overig</g:color>
-      <g:year>2026</g:year>
-      <g:mileage>75 km</g:mileage>
     </item>
     <item>
       <g:id>3221121</g:id>
@@ -199,15 +199,15 @@
     <item>
       <g:id>3234492</g:id>
       <g:title>Mazda Cx-5 2.0 Skyactiv-G 165 Skylease GT Automaat</g:title>
-      <g:description>76.447 km, 2017</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/mazda/cx-5/mazda-cx-5-2-0-skyactiv-g-165-skylease-gt-automaatnl-autoleerboseledtrekhaak/3234492/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/mazda/cx-5/mazda-cx-5-2-0-skyactiv-g-165-skylease-gt-automaatnl-autoleerboseledtrekhaak/3234492/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:MAZDA%20CX-5,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:2.0%20Skyactiv-G%20165%20Skylease%20GT%20Automaat,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:76.447%20km%252C%202017,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2023.350%252C-,x_60,y_45/q_80/v1795407258/gertvankeulen_meta_feed/3234492.jpg</g:image_link>
+      <g:description>76447 km, 2017</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/mazda/cx-5/mazda-cx-5-2-0-skyactiv-g-165-skylease-gt-automaatnl-autoleerboseledtrekhaak/3234492/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/mazda/cx-5/mazda-cx-5-2-0-skyactiv-g-165-skylease-gt-automaatnl-autoleerboseledtrekhaak/3234492/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179553710480301.JPG</g:image_link>
       <g:brand>Mazda</g:brand>
       <g:model>Cx-5</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>23350.00 EUR</g:price>
+      <g:price>23350 EUR</g:price>
       <g:color>Grijs</g:color>
       <g:year>2017</g:year>
       <g:mileage>76447 km</g:mileage>
@@ -357,33 +357,17 @@
       <g:mileage>89982 km</g:mileage>
     </item>
     <item>
-      <g:id>3234490</g:id>
-      <g:title>Volvo V60 2.0 T6 Plug-In Hybrid AWD Core Bright LONG Range 19 Kwh 1E EIG</g:title>
-      <g:description>74261 km, 2023</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-1e-eig-nl-autotrekhaaksoh-100/3234490/?store={store_code}</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-1e-eig-nl-autotrekhaaksoh-100/3234490/?store={store_code}</g:link>
-      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179586276549701.JPG</g:image_link>
-      <g:brand>Volvo</g:brand>
-      <g:model>V60</g:model>
-      <g:condition>used</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:price>32950 EUR</g:price>
-      <g:color>Grijs</g:color>
-      <g:year>2023</g:year>
-      <g:mileage>74261 km</g:mileage>
-    </item>
-    <item>
       <g:id>3234488</g:id>
       <g:title>Volvo V60 2.0 T6 Plug-In Hybrid AWD Core Bright LONG Range 19 Kwh Trekhaak</g:title>
-      <g:description>68.797 km, 2023</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-trekhaak68-000-km-soh-96/3234488/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-trekhaak68-000-km-soh-96/3234488/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:VOLVO%20V60,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:2.0%20T6%20Plug-In%20Hybrid%20AWD%20Core%20Bright%20LONG%20Range%2019%20Kwh%20Trekhaak,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:68.797%20km%252C%202023,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2033.350%252C-,x_60,y_45/q_80/v1795407258/gertvankeulen_meta_feed/3234488.jpg</g:image_link>
+      <g:description>68797 km, 2023</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-trekhaak68-000-km-soh-96/3234488/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/volvo/v60/volvo-v60-2-0-t6-plug-in-hybrid-awd-core-bright-long-range-19-kwh-trekhaak68-000-km-soh-96/3234488/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179577968836401.JPG</g:image_link>
       <g:brand>Volvo</g:brand>
       <g:model>V60</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>33350.00 EUR</g:price>
+      <g:price>33350 EUR</g:price>
       <g:color>Grijs</g:color>
       <g:year>2023</g:year>
       <g:mileage>68797 km</g:mileage>
