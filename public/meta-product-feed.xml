@@ -231,15 +231,15 @@
     <item>
       <g:id>3234496</g:id>
       <g:title>Kia Pro Ceed 1.5 T-GDI GT-Plusline Automaat</g:title>
-      <g:description>95298 km, 2021</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/kia/pro-ceed/kia-pro-ceed-1-5-t-gdi-gt-plusline-automaat1e-eig-nl-autofull-optionstrekhaak/3234496/?store={store_code}</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/kia/pro-ceed/kia-pro-ceed-1-5-t-gdi-gt-plusline-automaat1e-eig-nl-autofull-optionstrekhaak/3234496/?store={store_code}</g:link>
-      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179635285920401.JPG</g:image_link>
+      <g:description>95.298 km, 2021</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/kia/pro-ceed/kia-pro-ceed-1-5-t-gdi-gt-plusline-automaat1e-eig-nl-autofull-optionstrekhaak/3234496/?store=7437</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/kia/pro-ceed/kia-pro-ceed-1-5-t-gdi-gt-plusline-automaat1e-eig-nl-autofull-optionstrekhaak/3234496/?store=7437</g:link>
+      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:KIA%20PRO%20CEED,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.5%20T-GDI%20GT-Plusline%20Automaat,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:95.298%20km%252C%202021,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2022.600%252C-,x_60,y_45/q_80/v1795407258/gertvankeulen_meta_feed/3234496.jpg</g:image_link>
       <g:brand>Kia</g:brand>
       <g:model>Pro Ceed</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>22600 EUR</g:price>
+      <g:price>22600.00 EUR</g:price>
       <g:color>Zwart</g:color>
       <g:year>2021</g:year>
       <g:mileage>95298 km</g:mileage>
@@ -403,6 +403,22 @@
       <g:color>Grijs</g:color>
       <g:year>2022</g:year>
       <g:mileage>42578 km</g:mileage>
+    </item>
+    <item>
+      <g:id>3236246</g:id>
+      <g:title>Seat Mii 1.0 Style 5-Deurs Dynamic NL-AUTO</g:title>
+      <g:description>101.927 km, 2015</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/seat/mii/seat-mii-1-0-style-5-deurs-dynamic-nl-auto/3236246/?store=7437</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/seat/mii/seat-mii-1-0-style-5-deurs-dynamic-nl-auto/3236246/?store=7437</g:link>
+      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:SEAT%20MII,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.0%20Style%205-Deurs%20Dynamic%20NL-AUTO,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:101.927%20km%252C%202015,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%206.850%252C-,x_60,y_45/q_80/v1796531204/gertvankeulen_meta_feed/3236246.jpg</g:image_link>
+      <g:brand>Seat</g:brand>
+      <g:model>Mii</g:model>
+      <g:condition>used</g:condition>
+      <g:availability>in stock</g:availability>
+      <g:price>6850.00 EUR</g:price>
+      <g:color>Wit</g:color>
+      <g:year>2015</g:year>
+      <g:mileage>101927 km</g:mileage>
     </item>
     <item>
       <g:id>3237140</g:id>
