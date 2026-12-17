@@ -71,15 +71,15 @@
     <item>
       <g:id>3238521</g:id>
       <g:title>Citroen C4 Cactus 1.2 Shine Panodak</g:title>
-      <g:description>138.338 km, 2016</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/citroen/c4-cactus/citroen-c4-cactus-1-2-shine-panodaklmvled1e-eig-db-riem-vernieuwdgarantie/3238521/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/citroen/c4-cactus/citroen-c4-cactus-1-2-shine-panodaklmvled1e-eig-db-riem-vernieuwdgarantie/3238521/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:CITROEN%20C4%20CACTUS,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.2%20Shine%20Panodak,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:138.338%20km%252C%202016,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%206.850%252C-,x_60,y_45/q_80/v1797416620/gertvankeulen_meta_feed/3238521.jpg</g:image_link>
+      <g:description>138338 km, 2016</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/citroen/c4-cactus/citroen-c4-cactus-1-2-shine-panodaklmvled1e-eig-db-riem-vernieuwdgarantie/3238521/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/citroen/c4-cactus/citroen-c4-cactus-1-2-shine-panodaklmvled1e-eig-db-riem-vernieuwdgarantie/3238521/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179734214871001.JPG</g:image_link>
       <g:brand>Citroen</g:brand>
       <g:model>C4 Cactus</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>6850.00 EUR</g:price>
+      <g:price>6850 EUR</g:price>
       <g:color>Wit</g:color>
       <g:year>2016</g:year>
       <g:mileage>138338 km</g:mileage>
@@ -151,15 +151,15 @@
     <item>
       <g:id>3231839</g:id>
       <g:title>Ford Kuga 1.5 Ecoboost 150PK Trend Ultimate LMV</g:title>
-      <g:description>98.041 km, 2019</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/ford/kuga/ford-kuga-1-5-ecoboost-150pk-trend-ultimate-lmvcarplaytrekhaak-2000kg/3231839/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/ford/kuga/ford-kuga-1-5-ecoboost-150pk-trend-ultimate-lmvcarplaytrekhaak-2000kg/3231839/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:FORD%20KUGA,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.5%20Ecoboost%20150PK%20Trend%20Ultimate%20LMV,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:98.041%20km%252C%202019,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2014.250%252C-,x_60,y_45/q_80/v1795235113/gertvankeulen_meta_feed/3231839.jpg</g:image_link>
+      <g:description>98041 km, 2019</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/ford/kuga/ford-kuga-1-5-ecoboost-150pk-trend-ultimate-lmvcarplaytrekhaak-2000kg/3231839/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/ford/kuga/ford-kuga-1-5-ecoboost-150pk-trend-ultimate-lmvcarplaytrekhaak-2000kg/3231839/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179735239231501.JPG</g:image_link>
       <g:brand>Ford</g:brand>
       <g:model>Kuga</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>14250.00 EUR</g:price>
+      <g:price>14250 EUR</g:price>
       <g:color>Grijs</g:color>
       <g:year>2019</g:year>
       <g:mileage>98041 km</g:mileage>
@@ -167,15 +167,15 @@
     <item>
       <g:id>3238708</g:id>
       <g:title>Ford Puma 1.0 Ecoboost Hybrid 125PK ST-Line-X 2-TONE</g:title>
-      <g:description>73.005 km, 2021</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/ford/puma/ford-puma-1-0-ecoboost-hybrid-125pk-st-line-x-2-tonecarplayb-owinterpacktrekhaaknl-auto1e-eig/3238708/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/ford/puma/ford-puma-1-0-ecoboost-hybrid-125pk-st-line-x-2-tonecarplayb-owinterpacktrekhaaknl-auto1e-eig/3238708/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:FORD%20PUMA,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.0%20Ecoboost%20Hybrid%20125PK%20ST-Line-X%202-TONE,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:73.005%20km%252C%202021,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2017.250%252C-,x_60,y_45/q_80/v1796992002/gertvankeulen_meta_feed/3238708.jpg</g:image_link>
+      <g:description>73005 km, 2021</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/ford/puma/ford-puma-1-0-ecoboost-hybrid-125pk-st-line-x-2-tonecarplayb-owinterpacktrekhaaknl-auto1e-eig/3238708/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/ford/puma/ford-puma-1-0-ecoboost-hybrid-125pk-st-line-x-2-tonecarplayb-owinterpacktrekhaaknl-auto1e-eig/3238708/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179734210375701.JPG</g:image_link>
       <g:brand>Ford</g:brand>
       <g:model>Puma</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>17250.00 EUR</g:price>
+      <g:price>17250 EUR</g:price>
       <g:color>Rood</g:color>
       <g:year>2021</g:year>
       <g:mileage>73005 km</g:mileage>
@@ -231,15 +231,15 @@
     <item>
       <g:id>3233604</g:id>
       <g:title>Kia Picanto 1.0 CVVT Economyplusline 5-Deurs</g:title>
-      <g:description>69.895 km, 2019</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/kia/picanto/kia-picanto-1-0-cvvt-economyplusline-5-deursnl-auto1e-eig-airco/3233604/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/kia/picanto/kia-picanto-1-0-cvvt-economyplusline-5-deursnl-auto1e-eig-airco/3233604/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:KIA%20PICANTO,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.0%20CVVT%20Economyplusline%205-Deurs,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:69.895%20km%252C%202019,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%209.850%252C-,x_60,y_45/q_80/v1795757441/gertvankeulen_meta_feed/3233604.jpg</g:image_link>
+      <g:description>69895 km, 2019</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/kia/picanto/kia-picanto-1-0-cvvt-economyplusline-5-deursnl-auto1e-eig-airco/3233604/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/kia/picanto/kia-picanto-1-0-cvvt-economyplusline-5-deursnl-auto1e-eig-airco/3233604/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179682321870101.JPG</g:image_link>
       <g:brand>Kia</g:brand>
       <g:model>Picanto</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>9850.00 EUR</g:price>
+      <g:price>9850 EUR</g:price>
       <g:color>Zwart</g:color>
       <g:year>2019</g:year>
       <g:mileage>69895 km</g:mileage>
@@ -471,15 +471,15 @@
     <item>
       <g:id>3237139</g:id>
       <g:title>Toyota Aygo X 1.0 VVT-i MT Play Camera</g:title>
-      <g:description>72.328 km, 2022</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/toyota/aygo-x/toyota-aygo-x-1-0-vvt-i-mt-play-cameraacc-cruisecarplaynl-auto1e-eig/3237139/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/toyota/aygo-x/toyota-aygo-x-1-0-vvt-i-mt-play-cameraacc-cruisecarplaynl-auto1e-eig/3237139/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:TOYOTA%20AYGO%20X,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.0%20VVT-i%20MT%20Play%20Camera,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:72.328%20km%252C%202022,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2013.200%252C-,x_60,y_45/q_80/v1796384755/gertvankeulen_meta_feed/3237139.jpg</g:image_link>
+      <g:description>72328 km, 2022</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/toyota/aygo-x/toyota-aygo-x-1-0-vvt-i-mt-play-cameraacc-cruisecarplaynl-auto1e-eig/3237139/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/toyota/aygo-x/toyota-aygo-x-1-0-vvt-i-mt-play-cameraacc-cruisecarplaynl-auto1e-eig/3237139/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179724871527801.JPG</g:image_link>
       <g:brand>Toyota</g:brand>
       <g:model>Aygo X</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>13200.00 EUR</g:price>
+      <g:price>13200 EUR</g:price>
       <g:color>Zwart</g:color>
       <g:year>2022</g:year>
       <g:mileage>72328 km</g:mileage>
@@ -503,15 +503,15 @@
     <item>
       <g:id>3238767</g:id>
       <g:title>Volkswagen Polo 1.0 TSI Life Business DSG Automaat</g:title>
-      <g:description>74.087 km, 2022</g:description>
-      <link>https://www.gertvankeulen.nl/voorraad-occasions/volkswagen/polo/volkswagen-polo-1-0-tsi-life-business-dsg-automaatnw-modelcarplayledvirtual-cockpitnl-auto/3238767/?store=7437</link>
-      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/volkswagen/polo/volkswagen-polo-1-0-tsi-life-business-dsg-automaatnw-modelcarplayledvirtual-cockpitnl-auto/3238767/?store=7437</g:link>
-      <g:image_link>https://res.cloudinary.com/dbcf66fsf/image/upload/c_limit,h_800,w_1080/b_white,c_pad,g_north,h_1080,w_1080/c_scale,g_north_west,l_gertvankeulen_favicon_v2,w_90,x_40,y_40/c_fit,co_rgb:1a1a1a,g_north_west,l_text:Roboto_46_bold:VOLKSWAGEN%20POLO,w_960,x_60,y_824/c_fit,co_rgb:555555,g_north_west,l_text:Roboto_39:1.0%20TSI%20Life%20Business%20DSG%20Automaat,w_960,x_60,y_888/c_fit,co_rgb:555555,g_south_west,l_text:Roboto_41_bold:74.087%20km%252C%202022,w_500,x_60,y_45/co_rgb:f39200,g_south_east,l_text:Roboto_56_bold:%E2%82%AC%2019.400%252C-,x_60,y_45/q_80/v1797354701/gertvankeulen_meta_feed/3238767.jpg</g:image_link>
+      <g:description>74087 km, 2022</g:description>
+      <link>https://www.gertvankeulen.nl/voorraad-occasions/volkswagen/polo/volkswagen-polo-1-0-tsi-life-business-dsg-automaatnw-modelcarplayledvirtual-cockpitnl-auto/3238767/?store={store_code}</link>
+      <g:link>https://www.gertvankeulen.nl/voorraad-occasions/volkswagen/polo/volkswagen-polo-1-0-tsi-life-business-dsg-automaatnw-modelcarplayledvirtual-cockpitnl-auto/3238767/?store={store_code}</g:link>
+      <g:image_link>https://pics.auto-commerce.eu/ac0215/foto/179725703447701.JPG</g:image_link>
       <g:brand>Volkswagen</g:brand>
       <g:model>Polo</g:model>
       <g:condition>used</g:condition>
       <g:availability>in stock</g:availability>
-      <g:price>19400.00 EUR</g:price>
+      <g:price>19400 EUR</g:price>
       <g:color>Zwart</g:color>
       <g:year>2022</g:year>
       <g:mileage>74087 km</g:mileage>
